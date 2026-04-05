@@ -1,0 +1,6 @@
+[run]
+omit =
+    */ui/*
+    */app.py
+    */i18n.py
+    */services/ocr_service.py
